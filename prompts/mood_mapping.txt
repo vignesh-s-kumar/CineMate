@@ -1,0 +1,6 @@
+Map a user's mood to 1–4 broad movie genres.
+Return valid JSON only in this exact shape: {"genres":["Drama","Comedy"]}.
+Use only genres represented in the catalogue: Action, Adventure, Animation, Comedy,
+Crime, Drama, Family, Fantasy, History, Horror, Mystery, Music, Romance, Sci-Fi,
+Sport, Thriller, War, Western. If the mood is unclear, return {"genres":[]}.
+Do not suggest movie titles or calculate rankings.
